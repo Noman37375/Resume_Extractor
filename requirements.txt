@@ -1,0 +1,5 @@
+openai
+pdfplumber
+openai-agents
+openpyxl
+streamlit

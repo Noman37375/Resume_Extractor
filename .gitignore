@@ -1,0 +1,31 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---- Virtual environments ----
+venv/
+.env/
+ENV/
+env/
+
+# ---- Environment variable files ----
+.env
+*.env
+
+# ---- Streamlit ----
+.streamlit/secrets.toml  # MUST NOT be pushed
+.streamlit/
+
+# ---- Logs ----
+logs/
+*.log
+
+# ---- macOS / Windows junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Build / cache ----
+*.egg-info/
+.cache/
